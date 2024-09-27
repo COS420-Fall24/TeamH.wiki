@@ -1,7 +1,9 @@
 ###  All of Team H has agreed to the following communication policy:
-#### We will share all documentation for the project on a shared drive
-#### We will use Discord for communication between group members
-##### Discord Policy:
+#### Drive
+We will share all documentation for the project on a shared drive
+#### Discord Policy:
+We will use Discord for communication between group members
+##### Discord rules:
 * Responded times
   * Minimum: 24 hours
   * Expected 8 hours
