@@ -1,4 +1,5 @@
-###  All of Team H has agreed to the following communication policy:
+# Communication Policy
+All of Team H has agreed to the following communication policy:
 #### Drive
 We will share all documentation for the project on a shared drive
 #### Discord Policy:
