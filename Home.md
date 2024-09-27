@@ -1,2 +1,2 @@
-Welcome to the TeamH wiki!
+## Welcome to the TeamH wiki!
 [[Communication Policy]]
