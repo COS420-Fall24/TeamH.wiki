@@ -1,4 +1,4 @@
 ## Welcome to the TeamH wiki!
-### Important Threads: 
+### Important Pages: 
 * [[Communication Policy]]
 * [[Meeting Notes]]
