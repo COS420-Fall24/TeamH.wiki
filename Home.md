@@ -1,3 +1,3 @@
 ## Welcome to the TeamH wiki!
-Important Threads: 
+### Important Threads: 
 * [[Communication Policy]]
